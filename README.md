@@ -15,7 +15,7 @@
   <a href="https://ko-fi.com/uygarkurt"><img src="https://img.shields.io/badge/Support_on_Ko--fi-0077B6?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support me on Ko-fi"></a>
 </p>
 
-👉 **PyTorch notebook** — [looped-transformers-implement-train.ipynb](./looped-transformers-implement-train.ipynb)<br>
+👉 **Implementation Notebook** — [looped-transformers-implement-train.ipynb](./looped-transformers-implement-train.ipynb)<br>
 👉 **Presentation** — [Looped Transformer.pdf](./Looped%20Transformer.pdf)
 
 A looped transformer reuses the same block across multiple passes. Each pass adds depth without adding new weights. In this repository, we build a small looped transformer language model and train it on a short story about a fox. We use the same prompt, `The fox woke`, before and after training to see how the model’s output changes.
